@@ -2,7 +2,7 @@
 
 An end-to-end data project that tracks hourly air quality (US AQI) for five Indian cities: Nagpur, Pune, Mumbai, Delhi and Bengaluru.
 
-**Live dashboard:** (link coming soon)
+**Live dashboard:** https://india-aqi-intellignce.streamlit.app/
 
 ## What it does
 1. **Fetch** - pulls hourly PM10, PM2.5 and US AQI data from the Open-Meteo Air Quality API (`src/fetch.py`)
